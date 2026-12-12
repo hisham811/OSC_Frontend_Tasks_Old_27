@@ -1,0 +1,13 @@
+بسم الله ماشاء الله جميل التاسك يا وئام بس في كام حاجه لازم تاخدي بالك منها وهم :
+ 
+1-you use JS file to make changes in Nav & Tabs that was wrong to do because
+you should use JS of bootstrap  which has classes as data-bs-target that helps
+you to redirect from one tab to another without writing JS
+
+2- the responsive in desktop of content of frontend tab & content of programming tab weren't handled
+
+3-Navbar didn't have fixed position feature
+
+4-Scrollspy feature didn't Exist in the project
+
+  غير كده الشكل كان هو مطلوب بس كان في كام حاجه ناقصه وعاش عليكي وبالتوفيق في اللي جاي
