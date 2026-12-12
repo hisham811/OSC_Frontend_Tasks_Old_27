@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Academy</title>
+    <link
+      href="./bootstrap-5.3.8-dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid px-lg-5">
+          <a class="navbar-brand fw-bold" href="#home">Code Academy</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#home"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#courses">Courses</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="bg-primary text-white text-center py-5">
+        <div class="container py-4">
+          <h1 class="fw-bold fs-2">Start Your Coding Journey</h1>
+          <p class="mb-4">
+            Learn new skills and build amazing things with Code Academy.
+          </p>
+          <a href="#courses" class="btn btn-light">Discover Courses</a>
+        </div>
+      </section>
+      <section id="courses" class="py-5">
+        <div class="container">
+          <header class="text-center mb-4">
+            <h2 class="fw-bold">Explore Our Courses</h2>
+            <p class="text-muted">Choose the right path for your future.</p>
+            <div
+              class="d-flex justify-content-center gap-2 mb-4"
+              role="group"
+              aria-label="Filter courses"
+            >
+              <button
+                type="button"
+                class="btn btn-primary"
+                data-filter="all"
+                aria-pressed="true"
+              >
+                All Courses
+              </button>
+              <button
+                type="button"
+                class="btn btn-link text-decoration-none"
+                data-filter="frontend"
+                aria-pressed="false"
+              >
+                Frontend
+              </button>
+              <button
+                type="button"
+                class="btn btn-link text-decoration-none"
+                data-filter="programming"
+                aria-pressed="false"
+              >
+                Programming
+              </button>
+            </div>
+          </header>
+          <div data-pane="all">
+            <div class="row g-4">
+              <div class="col-12 col-md-6 col-lg-3">
+                <article class="card h-100 shadow-sm border-0">
+                  <div class="card-header bg-primary text-white border-0 py-4">
+                    <span class="badge bg-light text-primary mb-2"
+                      >Popular</span
+                    >
+                    <h3 class="h4 mb-0">HTML &amp; CSS</h3>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <p class="text-muted small">Web Development</p>
+                    <p>Learn how to structure and style modern websites.</p>
+                    <hr />
+                    <ul class="list-unstyled mb-4">
+                      <li>Level: Beginner</li>
+                      <li>Duration: 4 Weeks</li>
+                    </ul>
+                    <a
+                      href="#contact"
+                      class="btn btn-outline-primary w-100 mt-auto"
+                      >Join Course</a
+                    >
+                  </div>
+                </article>
+              </div>
+
+        
+              <div class="col-12 col-md-6 col-lg-3">
+                <article class="card h-100 shadow-sm border-0">
+                  <div class="card-header bg-success text-white border-0 py-4">
+                    <span class="badge bg-light text-success mb-2">New</span>
+                    <h3 class="h4 mb-0">Python</h3>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <p class="text-muted small">Programming</p>
+                    <p>Start coding and solve problems using Python.</p>
+                    <hr />
+                    <ul class="list-unstyled mb-4">
+                      <li>Level: Beginner</li>
+                      <li>Duration: 6 Weeks</li>
+                    </ul>
+                    <a
+                      href="#contact"
+                      class="btn btn-outline-success w-100 mt-auto"
+                      >Join Course</a
+                    >
+                  </div>
+                </article>
+              </div>
+
+              
+              <div class="col-12 col-md-6 col-lg-3">
+                <article class="card h-100 shadow-sm border-0">
+                  <div class="card-header bg-warning text-dark border-0 py-4">
+                    <span class="badge bg-dark text-white mb-2"
+                      >Intermediate</span
+                    >
+                    <h3 class="h4 mb-0">JavaScript</h3>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <p class="text-muted small">Web Development</p>
+                    <p>Make your websites interactive and dynamic.</p>
+                    <hr />
+                    <ul class="list-unstyled mb-4">
+                      <li>Level: Intermediate</li>
+                      <li>Duration: 5 Weeks</li>
+                    </ul>
+                    <a
+                      href="#contact"
+                      class="btn btn-outline-warning w-100 mt-auto"
+                      >Join Course</a
+                    >
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-12 col-md-6 col-lg-3">
+                <article class="card h-100 shadow-sm border-0">
+                  <div class="card-header bg-dark text-white border-0 py-4">
+                    <span class="badge bg-light text-dark mb-2">Advanced</span>
+                    <h3 class="h4 mb-0">React.js</h3>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <p class="text-muted small">Frontend</p>
+                    <p>Build modern user interfaces using React.</p>
+                    <hr />
+                    <ul class="list-unstyled mb-4">
+                      <li>Level: Advanced</li>
+                      <li>Duration: 8 Weeks</li>
+                    </ul>
+                    <a
+                      href="#contact"
+                      class="btn btn-outline-dark w-100 mt-auto"
+                      >Join Course</a
+                    >
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div data-pane="frontend" class="d-none">
+          <div class="row g-4">
+            <div class="col-12 col-md-6">
+              <article class="card border-0 shadow-sm h-100">
+                <div class="card-body p-4">
+                  <h3 class="text-primary">HTML &amp; CSS</h3>
+                  <p>Learn website structure and styling.</p>
+                  <span class="badge bg-primary">Beginner</span>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6">
+              <article class="card border-0 shadow-sm h-100">
+                <div class="card-body p-4">
+                  <h3 class="text-success">React.js</h3>
+                  <p>Build interactive interfaces and applications.</p>
+                  <span class="badge bg-success">Advanced</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div data-pane="programming" class="d-none">
+          <div class="row g-4">
+            <div class="col-12 col-md-6">
+              <article class="card border-0 shadow-sm h-100">
+                <div class="card-body p-4">
+                  <h3 class="text-success">Python</h3>
+                  <p>Learn programming fundamentals with Python.</p>
+                  <span class="badge bg-success">Beginner</span>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6">
+              <article class="card border-0 shadow-sm h-100">
+                <div class="card-body p-4">
+                  <h3 class="text-warning">JavaScript</h3>
+                  <p>Learn programming concepts for the web.</p>
+                  <span class="badge bg-warning text-dark">Intermediate</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="py-5 bg-white">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-3">About Us</h2>
+    <p class="text-muted mx-auto" style="max-width: 700px;">
+      Code Academy helps students learn programming through practical courses,
+      real projects, and expert guidance.
+    </p>
+  </div>
+</section>
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-10 col-lg-6">
+        <div class="card border-0 shadow-sm p-3 p-md-4">
+          <h2 class="text-center fw-bold mb-4">Join Our Academy</h2>
+
+          <form id="joinForm" novalidate>
+            <div class="mb-3">
+              <label for="fullName" class="form-label">Full Name</label>
+              <input type="text" id="fullName" name="fullName"
+                     class="form-control form-control-lg"
+                     placeholder="Enter your name" required />
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email"
+                     class="form-control form-control-lg"
+                     placeholder="Enter your email" required />
+            </div>
+
+            <div class="mb-4">
+              <label for="course" class="form-label">Choose a Course</label>
+              <select id="course" name="course" class="form-select form-select-lg" required>
+                <option value="" selected disabled>Select a course</option>
+                <option value="html-css">HTML &amp; CSS</option>
+                <option value="python">Python</option>
+                <option value="javascript">JavaScript</option>
+                <option value="react">React.js</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg w-100">Register Now</button>
+            <p id="formMessage" class="text-success text-center mt-3 mb-0" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    </main>
+    <footer class="bg-dark text-white-50 text-center py-3">
+  <p class="mb-0">&copy; 2026 Code Academy</p>
+</footer>
+
+    <script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
